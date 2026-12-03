@@ -6,7 +6,7 @@
    "credit": "Source: OpenRouter (openrouter.ai/rankings), as of 2026-11-20T01:56:25.608Z. Licensed under CC BY 4.0."
   },
   "eci": {
-   "as_of": "2026-12-02",
+   "as_of": "2026-12-03",
    "available": true,
    "credit": "Epoch AI, \"Epoch Capabilities Index\" (epoch.ai/eci). Licensed under CC BY 4.0."
   },
@@ -39,7 +39,7 @@
    "share": 0.21843,
    "rank_change": 0,
    "new_entry": false,
-   "eci": 159.4,
+   "eci": 159.2,
    "arena": 1474.4,
    "arena_rank": 43
   },
@@ -65,7 +65,7 @@
    "share": 0.02722,
    "rank_change": -1,
    "new_entry": false,
-   "eci": 153.8,
+   "eci": 153.6,
    "arena": 1475.8,
    "arena_rank": 37
   },
@@ -91,7 +91,7 @@
    "share": 0.02002,
    "rank_change": 0,
    "new_entry": false,
-   "eci": 168.5,
+   "eci": 168.3,
    "arena": 1507.0,
    "arena_rank": 5
   },
@@ -104,7 +104,7 @@
    "share": 0.01255,
    "rank_change": 13,
    "new_entry": false,
-   "eci": 154.4,
+   "eci": 154.3,
    "arena": 1435.6,
    "arena_rank": 110
   },
@@ -156,7 +156,7 @@
    "share": 0.00982,
    "rank_change": -1,
    "new_entry": false,
-   "eci": 157.0,
+   "eci": 156.9,
    "arena": 1481.1,
    "arena_rank": 33
   },
@@ -169,7 +169,7 @@
    "share": 0.00971,
    "rank_change": 30,
    "new_entry": false,
-   "eci": 160.0,
+   "eci": 159.8,
    "arena": null,
    "arena_rank": null
   },
@@ -208,7 +208,7 @@
    "share": 0.00878,
    "rank_change": -7,
    "new_entry": false,
-   "eci": 161.1,
+   "eci": 160.9,
    "arena": 1483.1,
    "arena_rank": 27
   },
@@ -221,7 +221,7 @@
    "share": 0.00822,
    "rank_change": -3,
    "new_entry": false,
-   "eci": 160.2,
+   "eci": 160.1,
    "arena": 1421.1,
    "arena_rank": 139
   },
@@ -234,7 +234,7 @@
    "share": 0.00822,
    "rank_change": -2,
    "new_entry": false,
-   "eci": 166.4,
+   "eci": 166.2,
    "arena": 1473.0,
    "arena_rank": 49
   },
@@ -273,7 +273,7 @@
    "share": 0.00699,
    "rank_change": -2,
    "new_entry": false,
-   "eci": 168.5,
+   "eci": 168.3,
    "arena": 1481.9,
    "arena_rank": 29
   },
@@ -325,7 +325,7 @@
    "share": 0.00522,
    "rank_change": 4,
    "new_entry": false,
-   "eci": 169.1,
+   "eci": 168.9,
    "arena": 1526.5,
    "arena_rank": 1
   },
@@ -338,7 +338,7 @@
    "share": 0.00489,
    "rank_change": -2,
    "new_entry": false,
-   "eci": 158.8,
+   "eci": 158.6,
    "arena": 1498.0,
    "arena_rank": 11
   },
@@ -364,7 +364,7 @@
    "share": 0.00375,
    "rank_change": 10,
    "new_entry": false,
-   "eci": 156.0,
+   "eci": 155.8,
    "arena": 1458.0,
    "arena_rank": 71
   },
@@ -377,7 +377,7 @@
    "share": 0.00334,
    "rank_change": 7,
    "new_entry": false,
-   "eci": 158.7,
+   "eci": 158.1,
    "arena": null,
    "arena_rank": null
   },
@@ -429,7 +429,7 @@
    "share": 0.0028,
    "rank_change": 6,
    "new_entry": false,
-   "eci": 162.6,
+   "eci": 168.1,
    "arena": 1463.7,
    "arena_rank": 64
   },
@@ -455,7 +455,7 @@
    "share": 0.00276,
    "rank_change": -3,
    "new_entry": false,
-   "eci": 167.3,
+   "eci": 167.1,
    "arena": 1473.9,
    "arena_rank": 45
   },
@@ -468,7 +468,7 @@
    "share": 0.00261,
    "rank_change": -1,
    "new_entry": false,
-   "eci": 153.1,
+   "eci": 153.0,
    "arena": 1475.2,
    "arena_rank": 40
   },
@@ -481,7 +481,7 @@
    "share": 0.00258,
    "rank_change": -7,
    "new_entry": false,
-   "eci": 158.6,
+   "eci": 158.4,
    "arena": 1487.9,
    "arena_rank": 22
   },
@@ -507,7 +507,7 @@
    "share": 0.00242,
    "rank_change": null,
    "new_entry": true,
-   "eci": 171.8,
+   "eci": 171.6,
    "arena": 1512.2,
    "arena_rank": 3
   },
@@ -533,7 +533,7 @@
    "share": 0.00186,
    "rank_change": 0,
    "new_entry": false,
-   "eci": 173.2,
+   "eci": 172.9,
    "arena": 1502.2,
    "arena_rank": 8
   },
@@ -572,7 +572,7 @@
    "share": 0.00167,
    "rank_change": 1,
    "new_entry": false,
-   "eci": 145.1,
+   "eci": 145.0,
    "arena": 1433.1,
    "arena_rank": 118
   },
@@ -585,7 +585,7 @@
    "share": 0.00166,
    "rank_change": -5,
    "new_entry": false,
-   "eci": 166.5,
+   "eci": 166.3,
    "arena": 1519.8,
    "arena_rank": 2
   },
@@ -598,7 +598,7 @@
    "share": 0.00161,
    "rank_change": -2,
    "new_entry": false,
-   "eci": 152.4,
+   "eci": 152.3,
    "arena": 1473.0,
    "arena_rank": 50
   },
@@ -611,7 +611,7 @@
    "share": null,
    "rank_change": null,
    "new_entry": false,
-   "eci": 171.6,
+   "eci": 171.4,
    "arena": 1466.7,
    "arena_rank": 57
   },
@@ -624,7 +624,7 @@
    "share": null,
    "rank_change": null,
    "new_entry": false,
-   "eci": 169.1,
+   "eci": 168.9,
    "arena": 1475.4,
    "arena_rank": 38
   },
@@ -637,7 +637,7 @@
    "share": null,
    "rank_change": null,
    "new_entry": false,
-   "eci": 166.9,
+   "eci": 166.7,
    "arena": 1502.1,
    "arena_rank": 9
   },
@@ -650,7 +650,7 @@
    "share": null,
    "rank_change": null,
    "new_entry": false,
-   "eci": 166.5,
+   "eci": 166.3,
    "arena": 1490.1,
    "arena_rank": 17
   },
@@ -663,7 +663,7 @@
    "share": null,
    "rank_change": null,
    "new_entry": false,
-   "eci": 164.6,
+   "eci": 164.4,
    "arena": 1489.7,
    "arena_rank": 19
   },
@@ -676,7 +676,7 @@
    "share": null,
    "rank_change": null,
    "new_entry": false,
-   "eci": 164.1,
+   "eci": 163.9,
    "arena": 1504.1,
    "arena_rank": 6
   },
@@ -689,7 +689,7 @@
    "share": null,
    "rank_change": null,
    "new_entry": false,
-   "eci": 163.7,
+   "eci": 163.5,
    "arena": 1457.9,
    "arena_rank": 72
   },
@@ -702,7 +702,7 @@
    "share": null,
    "rank_change": null,
    "new_entry": false,
-   "eci": 163.0,
+   "eci": 162.8,
    "arena": 1485.2,
    "arena_rank": 25
   },
@@ -715,7 +715,7 @@
    "share": null,
    "rank_change": null,
    "new_entry": false,
-   "eci": 162.8,
+   "eci": 162.7,
    "arena": null,
    "arena_rank": null
   },
@@ -728,7 +728,7 @@
    "share": null,
    "rank_change": null,
    "new_entry": false,
-   "eci": 161.8,
+   "eci": 161.7,
    "arena": 1511.9,
    "arena_rank": 4
   },
@@ -741,7 +741,7 @@
    "share": null,
    "rank_change": null,
    "new_entry": false,
-   "eci": 160.7,
+   "eci": 160.6,
    "arena": 1468.1,
    "arena_rank": 55
   },
@@ -754,7 +754,7 @@
    "share": null,
    "rank_change": null,
    "new_entry": false,
-   "eci": 160.3,
+   "eci": 160.2,
    "arena": null,
    "arena_rank": null
   },
@@ -767,7 +767,7 @@
    "share": null,
    "rank_change": null,
    "new_entry": false,
-   "eci": 160.2,
+   "eci": 160.1,
    "arena": 1476.2,
    "arena_rank": 35
   },
@@ -780,7 +780,7 @@
    "share": null,
    "rank_change": null,
    "new_entry": false,
-   "eci": 159.9,
+   "eci": 159.7,
    "arena": 1474.0,
    "arena_rank": 44
   },
@@ -793,10 +793,10 @@
    "share": null,
    "rank_change": null,
    "new_entry": false,
-   "eci": 158.4,
+   "eci": 158.2,
    "arena": 1489.7,
    "arena_rank": 18
   }
  ],
- "generated_at": "2026-12-02T00:09:14Z"
+ "generated_at": "2026-12-03T00:09:54Z"
 }

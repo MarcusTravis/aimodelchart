@@ -2,7 +2,7 @@
 
 > Free, ad-free daily tracker of the most-used AI models and how smart they are. Popularity (OpenRouter token share) is shown next to two separate intelligence scores: Epoch Capabilities Index (ECI) and LMArena Arena Score. Scores are never blended into one number.
 
-Last updated: December 18, 2026 (UTC)
+Last updated: December 19, 2026 (UTC)
 
 ## Pages and data
 
@@ -31,16 +31,16 @@ Last updated: December 18, 2026 (UTC)
 
 ## Highest Epoch Capabilities Index (among models on the chart)
 
-1. GPT-6.3 Astra (OpenAI, Closed weights): ECI 175.1
-2. Claude Fable 5.2 (Anthropic, Closed weights): ECI 172.1
-3. Gemini 4 Neon (Google DeepMind, Closed weights): ECI 170.5
-4. GPT-6.2 Astra (OpenAI, Closed weights): ECI 170.5
-5. GPT-6 Astra (OpenAI, Closed weights): ECI 168.7
-6. Gemini 4 Carbon (Google DeepMind, Closed weights): ECI 168.6
-7. GPT-6.2 Sol (OpenAI, Closed weights): ECI 168.2
-8. GPT-6.1 Sol (OpenAI, Closed weights): ECI 167.9
-9. Claude Opus 5.5 (Anthropic, Closed weights): ECI 167.8
-10. GPT-6.1 Terra (OpenAI, Closed weights): ECI 166.8
+1. GPT-6.3 Astra (OpenAI, Closed weights): ECI 174.7
+2. Claude Fable 5.2 (Anthropic, Closed weights): ECI 172.5
+3. GPT-6.2 Astra (OpenAI, Closed weights): ECI 170.9
+4. Gemini 4 Neon (Google DeepMind, Closed weights): ECI 170.5
+5. Gemini 4 Carbon (Google DeepMind, Closed weights): ECI 169.1
+6. GPT-6 Astra (OpenAI, Closed weights): ECI 169.1
+7. GPT-6.2 Sol (OpenAI, Closed weights): ECI 168.5
+8. GPT-6.1 Sol (OpenAI, Closed weights): ECI 168.3
+9. Claude Opus 5.5 (Anthropic, Closed weights): ECI 168.2
+10. GPT-6.1 Terra (OpenAI, Closed weights): ECI 167.1
 
 ## Highest LMArena Arena Score (among models on the chart)
 

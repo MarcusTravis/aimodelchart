@@ -6,7 +6,7 @@
    "credit": "Source: OpenRouter (openrouter.ai/rankings), as of 2026-11-20T01:56:25.608Z. Licensed under CC BY 4.0."
   },
   "eci": {
-   "as_of": "2026-12-18",
+   "as_of": "2026-12-19",
    "available": true,
    "credit": "Epoch AI, \"Epoch Capabilities Index\" (epoch.ai/eci). Licensed under CC BY 4.0."
   },
@@ -39,7 +39,7 @@
    "share": 0.21843,
    "rank_change": 0,
    "new_entry": false,
-   "eci": 158.9,
+   "eci": 159.0,
    "arena": null,
    "arena_rank": null
   },
@@ -65,7 +65,7 @@
    "share": 0.02722,
    "rank_change": -1,
    "new_entry": false,
-   "eci": 153.6,
+   "eci": 153.7,
    "arena": 1474.4,
    "arena_rank": 44
   },
@@ -91,7 +91,7 @@
    "share": 0.02002,
    "rank_change": 0,
    "new_entry": false,
-   "eci": 167.8,
+   "eci": 168.2,
    "arena": 1504.3,
    "arena_rank": 7
   },
@@ -156,7 +156,7 @@
    "share": 0.00982,
    "rank_change": -1,
    "new_entry": false,
-   "eci": 157.0,
+   "eci": 157.1,
    "arena": 1481.5,
    "arena_rank": 32
   },
@@ -169,7 +169,7 @@
    "share": 0.00971,
    "rank_change": 30,
    "new_entry": false,
-   "eci": 159.8,
+   "eci": 159.9,
    "arena": null,
    "arena_rank": null
   },
@@ -208,7 +208,7 @@
    "share": 0.00878,
    "rank_change": -7,
    "new_entry": false,
-   "eci": 160.9,
+   "eci": 161.1,
    "arena": 1483.5,
    "arena_rank": 28
   },
@@ -221,7 +221,7 @@
    "share": 0.00822,
    "rank_change": -3,
    "new_entry": false,
-   "eci": 160.1,
+   "eci": 160.2,
    "arena": 1422.3,
    "arena_rank": 139
   },
@@ -234,7 +234,7 @@
    "share": 0.00822,
    "rank_change": -2,
    "new_entry": false,
-   "eci": 165.7,
+   "eci": 166.0,
    "arena": 1472.9,
    "arena_rank": 51
   },
@@ -273,7 +273,7 @@
    "share": 0.00699,
    "rank_change": -2,
    "new_entry": false,
-   "eci": 167.9,
+   "eci": 168.3,
    "arena": 1482.1,
    "arena_rank": 30
   },
@@ -312,7 +312,7 @@
    "share": 0.00535,
    "rank_change": 1,
    "new_entry": false,
-   "eci": 158.9,
+   "eci": 159.0,
    "arena": 1411.7,
    "arena_rank": 159
   },
@@ -325,7 +325,7 @@
    "share": 0.00522,
    "rank_change": 4,
    "new_entry": false,
-   "eci": 168.6,
+   "eci": 169.1,
    "arena": 1528.0,
    "arena_rank": 2
   },
@@ -338,7 +338,7 @@
    "share": 0.00489,
    "rank_change": -2,
    "new_entry": false,
-   "eci": 158.6,
+   "eci": 158.9,
    "arena": 1496.3,
    "arena_rank": 14
   },
@@ -364,7 +364,7 @@
    "share": 0.00375,
    "rank_change": 10,
    "new_entry": false,
-   "eci": 155.8,
+   "eci": 155.9,
    "arena": 1458.4,
    "arena_rank": 72
   },
@@ -377,7 +377,7 @@
    "share": 0.00334,
    "rank_change": 7,
    "new_entry": false,
-   "eci": 158.2,
+   "eci": 158.3,
    "arena": 1477.6,
    "arena_rank": 37
   },
@@ -429,7 +429,7 @@
    "share": 0.0028,
    "rank_change": 6,
    "new_entry": false,
-   "eci": 168.2,
+   "eci": 168.5,
    "arena": 1466.3,
    "arena_rank": 58
   },
@@ -455,7 +455,7 @@
    "share": 0.00276,
    "rank_change": -3,
    "new_entry": false,
-   "eci": 166.8,
+   "eci": 167.1,
    "arena": 1473.4,
    "arena_rank": 49
   },
@@ -481,7 +481,7 @@
    "share": 0.00258,
    "rank_change": -7,
    "new_entry": false,
-   "eci": 158.4,
+   "eci": 158.5,
    "arena": 1487.9,
    "arena_rank": 23
   },
@@ -533,7 +533,7 @@
    "share": 0.00186,
    "rank_change": 0,
    "new_entry": false,
-   "eci": 172.1,
+   "eci": 172.5,
    "arena": 1506.6,
    "arena_rank": 6
   },
@@ -572,7 +572,7 @@
    "share": 0.00167,
    "rank_change": 1,
    "new_entry": false,
-   "eci": 144.7,
+   "eci": 144.6,
    "arena": 1433.0,
    "arena_rank": 119
   },
@@ -585,7 +585,7 @@
    "share": 0.00166,
    "rank_change": -5,
    "new_entry": false,
-   "eci": 166.1,
+   "eci": 166.5,
    "arena": 1522.7,
    "arena_rank": 3
   },
@@ -611,7 +611,7 @@
    "share": null,
    "rank_change": null,
    "new_entry": false,
-   "eci": 175.1,
+   "eci": 174.7,
    "arena": 1549.2,
    "arena_rank": 1
   },
@@ -624,7 +624,7 @@
    "share": null,
    "rank_change": null,
    "new_entry": false,
-   "eci": 170.5,
+   "eci": 170.9,
    "arena": 1461.2,
    "arena_rank": 67
   },
@@ -637,7 +637,7 @@
    "share": null,
    "rank_change": null,
    "new_entry": false,
-   "eci": 168.7,
+   "eci": 169.1,
    "arena": 1477.7,
    "arena_rank": 36
   },
@@ -650,7 +650,7 @@
    "share": null,
    "rank_change": null,
    "new_entry": false,
-   "eci": 166.1,
+   "eci": 166.4,
    "arena": 1500.3,
    "arena_rank": 11
   },
@@ -663,7 +663,7 @@
    "share": null,
    "rank_change": null,
    "new_entry": false,
-   "eci": 165.6,
+   "eci": 165.8,
    "arena": 1494.9,
    "arena_rank": 15
   },
@@ -676,7 +676,7 @@
    "share": null,
    "rank_change": null,
    "new_entry": false,
-   "eci": 164.1,
+   "eci": 164.4,
    "arena": 1489.7,
    "arena_rank": 21
   },
@@ -689,7 +689,7 @@
    "share": null,
    "rank_change": null,
    "new_entry": false,
-   "eci": 163.7,
+   "eci": 164.0,
    "arena": 1504.0,
    "arena_rank": 8
   },
@@ -702,7 +702,7 @@
    "share": null,
    "rank_change": null,
    "new_entry": false,
-   "eci": 163.3,
+   "eci": 163.6,
    "arena": 1459.2,
    "arena_rank": 71
   },
@@ -715,7 +715,7 @@
    "share": null,
    "rank_change": null,
    "new_entry": false,
-   "eci": 162.8,
+   "eci": 163.0,
    "arena": 1485.3,
    "arena_rank": 26
   },
@@ -728,7 +728,7 @@
    "share": null,
    "rank_change": null,
    "new_entry": false,
-   "eci": 162.6,
+   "eci": 162.8,
    "arena": null,
    "arena_rank": null
   },
@@ -741,7 +741,7 @@
    "share": null,
    "rank_change": null,
    "new_entry": false,
-   "eci": 161.3,
+   "eci": 161.4,
    "arena": 1512.8,
    "arena_rank": 4
   },
@@ -754,7 +754,7 @@
    "share": null,
    "rank_change": null,
    "new_entry": false,
-   "eci": 160.6,
+   "eci": 160.8,
    "arena": 1468.2,
    "arena_rank": 56
   },
@@ -767,7 +767,7 @@
    "share": null,
    "rank_change": null,
    "new_entry": false,
-   "eci": 160.6,
+   "eci": 160.8,
    "arena": null,
    "arena_rank": null
   },
@@ -780,23 +780,23 @@
    "share": null,
    "rank_change": null,
    "new_entry": false,
-   "eci": 160.2,
+   "eci": 160.6,
    "arena": null,
    "arena_rank": null
   },
   {
-   "name": "GPT-5.4 Pro",
-   "maker": "OpenAI",
-   "access": "Closed",
+   "name": "Mistral 5 Flash Preview",
+   "maker": "Mistral AI,Nvidia",
+   "access": "Open",
    "pop_rank": null,
    "tokens": null,
    "share": null,
    "rank_change": null,
    "new_entry": false,
-   "eci": 160.2,
+   "eci": 160.4,
    "arena": null,
    "arena_rank": null
   }
  ],
- "generated_at": "2026-12-18T00:06:43Z"
+ "generated_at": "2026-12-19T00:05:50Z"
 }

@@ -6,12 +6,12 @@
    "credit": "Source: OpenRouter (openrouter.ai/rankings), as of 2026-11-20T01:56:25.608Z. Licensed under CC BY 4.0."
   },
   "eci": {
-   "as_of": "2026-12-22",
+   "as_of": "2026-12-23",
    "available": true,
    "credit": "Epoch AI, \"Epoch Capabilities Index\" (epoch.ai/eci). Licensed under CC BY 4.0."
   },
   "arena": {
-   "as_of": "2026-12-18",
+   "as_of": "2026-12-20",
    "available": true,
    "credit": "LMArena text leaderboard, overall with style control, Arena Score (huggingface.co/datasets/lmarena-ai/leaderboard-dataset). Licensed under CC BY 4.0."
   }
@@ -53,7 +53,7 @@
    "rank_change": 1,
    "new_entry": false,
    "eci": 156.8,
-   "arena": 1440.8,
+   "arena": 1441.1,
    "arena_rank": 107
   },
   {
@@ -66,8 +66,8 @@
    "rank_change": -1,
    "new_entry": false,
    "eci": 153.4,
-   "arena": 1473.8,
-   "arena_rank": 47
+   "arena": 1474.1,
+   "arena_rank": 46
   },
   {
    "name": "hy4",
@@ -92,7 +92,7 @@
    "rank_change": 0,
    "new_entry": false,
    "eci": 168.3,
-   "arena": 1503.7,
+   "arena": 1503.4,
    "arena_rank": 8
   },
   {
@@ -105,8 +105,8 @@
    "rank_change": 13,
    "new_entry": false,
    "eci": 154.1,
-   "arena": 1435.6,
-   "arena_rank": 114
+   "arena": 1435.8,
+   "arena_rank": 115
   },
   {
    "name": "Minimax m3.1 Flash",
@@ -131,7 +131,7 @@
    "rank_change": 0,
    "new_entry": false,
    "eci": null,
-   "arena": 1449.5,
+   "arena": 1449.7,
    "arena_rank": 90
   },
   {
@@ -144,8 +144,8 @@
    "rank_change": 2,
    "new_entry": false,
    "eci": 146.8,
-   "arena": 1427.1,
-   "arena_rank": 128
+   "arena": 1426.8,
+   "arena_rank": 129
   },
   {
    "name": "GLM-5.3",
@@ -157,8 +157,8 @@
    "rank_change": -1,
    "new_entry": false,
    "eci": 156.8,
-   "arena": 1482.3,
-   "arena_rank": 31
+   "arena": 1482.7,
+   "arena_rank": 30
   },
   {
    "name": "Qwen4-Max",
@@ -183,8 +183,8 @@
    "rank_change": 6,
    "new_entry": false,
    "eci": null,
-   "arena": 1415.0,
-   "arena_rank": 152
+   "arena": 1415.5,
+   "arena_rank": 154
   },
   {
    "name": "Ernie 5.5 Flash Preview",
@@ -209,7 +209,7 @@
    "rank_change": -7,
    "new_entry": false,
    "eci": 161.1,
-   "arena": 1484.5,
+   "arena": 1484.8,
    "arena_rank": 28
   },
   {
@@ -222,8 +222,8 @@
    "rank_change": -3,
    "new_entry": false,
    "eci": 160.1,
-   "arena": 1422.3,
-   "arena_rank": 140
+   "arena": 1423.0,
+   "arena_rank": 141
   },
   {
    "name": "Claude Sonnet 5.5",
@@ -235,8 +235,8 @@
    "rank_change": -2,
    "new_entry": false,
    "eci": 165.9,
-   "arena": 1473.2,
-   "arena_rank": 51
+   "arena": 1473.5,
+   "arena_rank": 50
   },
   {
    "name": "Muse Spark 1.3 Contributor",
@@ -274,8 +274,8 @@
    "rank_change": -2,
    "new_entry": false,
    "eci": 168.0,
-   "arena": 1481.8,
-   "arena_rank": 33
+   "arena": 1482.1,
+   "arena_rank": 32
   },
   {
    "name": "Jev 1.14",
@@ -300,8 +300,8 @@
    "rank_change": -15,
    "new_entry": false,
    "eci": null,
-   "arena": 1447.8,
-   "arena_rank": 95
+   "arena": 1448.2,
+   "arena_rank": 93
   },
   {
    "name": "Inkling 2 Small",
@@ -313,8 +313,8 @@
    "rank_change": 1,
    "new_entry": false,
    "eci": 158.4,
-   "arena": 1410.8,
-   "arena_rank": 164
+   "arena": 1411.4,
+   "arena_rank": 163
   },
   {
    "name": "Gemini 4 Carbon",
@@ -326,7 +326,7 @@
    "rank_change": 4,
    "new_entry": false,
    "eci": 169.6,
-   "arena": 1527.0,
+   "arena": 1528.3,
    "arena_rank": 2
   },
   {
@@ -339,8 +339,8 @@
    "rank_change": -2,
    "new_entry": false,
    "eci": 158.2,
-   "arena": 1496.0,
-   "arena_rank": 14
+   "arena": 1497.0,
+   "arena_rank": 13
   },
   {
    "name": "GPT-5.6 Luna",
@@ -352,7 +352,7 @@
    "rank_change": -4,
    "new_entry": false,
    "eci": 156.6,
-   "arena": 1453.3,
+   "arena": 1453.4,
    "arena_rank": 86
   },
   {
@@ -366,7 +366,7 @@
    "new_entry": false,
    "eci": 155.7,
    "arena": 1458.5,
-   "arena_rank": 73
+   "arena_rank": 74
   },
   {
    "name": "Muse Ember",
@@ -430,8 +430,8 @@
    "rank_change": 6,
    "new_entry": false,
    "eci": 169.4,
-   "arena": 1464.6,
-   "arena_rank": 65
+   "arena": 1466.0,
+   "arena_rank": 60
   },
   {
    "name": "NVIDIA-Nemotron-3.5-Lightning-30B-A3B",
@@ -443,8 +443,8 @@
    "rank_change": 0,
    "new_entry": false,
    "eci": null,
-   "arena": 1351.2,
-   "arena_rank": 232
+   "arena": 1351.4,
+   "arena_rank": 233
   },
   {
    "name": "GPT-6.1 Terra",
@@ -456,8 +456,8 @@
    "rank_change": -3,
    "new_entry": false,
    "eci": 167.5,
-   "arena": 1474.5,
-   "arena_rank": 45
+   "arena": 1475.5,
+   "arena_rank": 41
   },
   {
    "name": "GLM-5.2",
@@ -469,7 +469,7 @@
    "rank_change": -1,
    "new_entry": false,
    "eci": 153.0,
-   "arena": 1475.1,
+   "arena": 1475.3,
    "arena_rank": 42
   },
   {
@@ -482,7 +482,7 @@
    "rank_change": -7,
    "new_entry": false,
    "eci": 158.4,
-   "arena": 1488.0,
+   "arena": 1487.5,
    "arena_rank": 24
   },
   {
@@ -495,7 +495,7 @@
    "rank_change": -1,
    "new_entry": false,
    "eci": null,
-   "arena": 1480.0,
+   "arena": 1480.5,
    "arena_rank": 35
   },
   {
@@ -508,7 +508,7 @@
    "rank_change": null,
    "new_entry": true,
    "eci": 170.9,
-   "arena": 1513.5,
+   "arena": 1514.0,
    "arena_rank": 4
   },
   {
@@ -521,8 +521,8 @@
    "rank_change": -7,
    "new_entry": false,
    "eci": null,
-   "arena": 1436.7,
-   "arena_rank": 112
+   "arena": 1435.9,
+   "arena_rank": 114
   },
   {
    "name": "Claude Fable 5.2",
@@ -534,7 +534,7 @@
    "rank_change": 0,
    "new_entry": false,
    "eci": 172.1,
-   "arena": 1506.6,
+   "arena": 1505.9,
    "arena_rank": 6
   },
   {
@@ -573,8 +573,8 @@
    "rank_change": 1,
    "new_entry": false,
    "eci": 144.3,
-   "arena": 1433.1,
-   "arena_rank": 120
+   "arena": 1433.0,
+   "arena_rank": 121
   },
   {
    "name": "Gemini 4 Argon",
@@ -586,7 +586,7 @@
    "rank_change": -5,
    "new_entry": false,
    "eci": 166.5,
-   "arena": 1522.7,
+   "arena": 1523.0,
    "arena_rank": 3
   },
   {
@@ -625,7 +625,7 @@
    "rank_change": null,
    "new_entry": false,
    "eci": 174.8,
-   "arena": 1549.6,
+   "arena": 1551.5,
    "arena_rank": 1
   },
   {
@@ -638,8 +638,8 @@
    "rank_change": null,
    "new_entry": false,
    "eci": 171.1,
-   "arena": 1460.7,
-   "arena_rank": 69
+   "arena": 1459.0,
+   "arena_rank": 72
   },
   {
    "name": "GPT-6 Astra",
@@ -664,8 +664,8 @@
    "rank_change": null,
    "new_entry": false,
    "eci": 166.2,
-   "arena": 1500.9,
-   "arena_rank": 11
+   "arena": 1501.3,
+   "arena_rank": 10
   },
   {
    "name": "Gemini 4 Hydrogen",
@@ -677,7 +677,7 @@
    "rank_change": null,
    "new_entry": false,
    "eci": 165.6,
-   "arena": 1494.5,
+   "arena": 1495.1,
    "arena_rank": 16
   },
   {
@@ -690,8 +690,8 @@
    "rank_change": null,
    "new_entry": false,
    "eci": 164.2,
-   "arena": 1489.6,
-   "arena_rank": 22
+   "arena": 1489.7,
+   "arena_rank": 21
   },
   {
    "name": "GPT-6 Sol",
@@ -703,8 +703,8 @@
    "rank_change": null,
    "new_entry": false,
    "eci": 163.8,
-   "arena": 1460.0,
-   "arena_rank": 71
+   "arena": 1459.8,
+   "arena_rank": 70
   },
   {
    "name": "Claude Fable 5",
@@ -716,7 +716,7 @@
    "rank_change": null,
    "new_entry": false,
    "eci": 163.6,
-   "arena": 1503.9,
+   "arena": 1504.1,
    "arena_rank": 7
   },
   {
@@ -755,7 +755,7 @@
    "rank_change": null,
    "new_entry": false,
    "eci": 161.7,
-   "arena": 1513.2,
+   "arena": 1513.8,
    "arena_rank": 5
   },
   {
@@ -768,7 +768,7 @@
    "rank_change": null,
    "new_entry": false,
    "eci": 160.5,
-   "arena": 1468.1,
+   "arena": 1468.3,
    "arena_rank": 57
   },
   {
@@ -798,5 +798,5 @@
    "arena_rank": null
   }
  ],
- "generated_at": "2026-12-22T00:07:00Z"
+ "generated_at": "2026-12-23T00:06:31Z"
 }

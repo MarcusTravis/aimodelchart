@@ -2,7 +2,7 @@
 
 > Free, ad-free daily tracker of the most-used AI models and how smart they are. Popularity (OpenRouter token share) is shown next to two separate intelligence scores: Epoch Capabilities Index (ECI) and LMArena Arena Score. Scores are never blended into one number.
 
-Last updated: December 24, 2026 (UTC)
+Last updated: December 25, 2026 (UTC)
 
 ## Pages and data
 
@@ -47,13 +47,13 @@ Last updated: December 24, 2026 (UTC)
 1. GPT-6.3 Astra (OpenAI, Closed weights): 1552
 2. Gemini 4 Carbon (Google DeepMind, Closed weights): 1528
 3. Gemini 4 Argon (Google DeepMind, Closed weights): 1523
-4. Gemini 4 Neon (Google DeepMind, Closed weights): 1514
-5. Muse Wonder (Meta AI, Closed weights): 1514
-6. Claude Fable 5.2 (Anthropic, Closed weights): 1506
+4. Gemini 4 Neon (Google DeepMind, Closed weights): 1517
+5. Muse Wonder (Meta AI, Closed weights): 1513
+6. Claude Fable 5.2 (Anthropic, Closed weights): 1505
 7. Claude Fable 5 (Anthropic, Closed weights): 1504
 8. Claude Opus 5.5 (Anthropic, Closed weights): 1503
 9. Claude Fable 5.1 (Anthropic, Closed weights): 1501
-10. Gemini 3.8 Flash (Google DeepMind, Closed weights): 1497
+10. Gemini 3.8 Flash (Google DeepMind, Closed weights): 1498
 
 ## Sources (each CC BY 4.0)
 

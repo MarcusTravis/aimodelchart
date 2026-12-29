@@ -6,7 +6,7 @@
    "credit": "Source: OpenRouter (openrouter.ai/rankings), as of 2026-11-20T01:56:25.608Z. Licensed under CC BY 4.0."
   },
   "eci": {
-   "as_of": "2026-12-28",
+   "as_of": "2026-12-29",
    "available": true,
    "credit": "Epoch AI, \"Epoch Capabilities Index\" (epoch.ai/eci). Licensed under CC BY 4.0."
   },
@@ -52,7 +52,7 @@
    "share": 0.02956,
    "rank_change": 1,
    "new_entry": false,
-   "eci": 156.9,
+   "eci": 156.8,
    "arena": 1440.6,
    "arena_rank": 111
   },
@@ -169,7 +169,7 @@
    "share": 0.00971,
    "rank_change": 30,
    "new_entry": false,
-   "eci": 159.6,
+   "eci": 159.5,
    "arena": null,
    "arena_rank": null
   },
@@ -208,7 +208,7 @@
    "share": 0.00878,
    "rank_change": -7,
    "new_entry": false,
-   "eci": 161.1,
+   "eci": 161.0,
    "arena": 1480.5,
    "arena_rank": 37
   },
@@ -221,7 +221,7 @@
    "share": 0.00822,
    "rank_change": -3,
    "new_entry": false,
-   "eci": 160.1,
+   "eci": 160.0,
    "arena": 1423.6,
    "arena_rank": 141
   },
@@ -312,7 +312,7 @@
    "share": 0.00535,
    "rank_change": 1,
    "new_entry": false,
-   "eci": 158.5,
+   "eci": 158.4,
    "arena": 1409.9,
    "arena_rank": 169
   },
@@ -429,7 +429,7 @@
    "share": 0.0028,
    "rank_change": 6,
    "new_entry": false,
-   "eci": 169.3,
+   "eci": 169.4,
    "arena": 1465.1,
    "arena_rank": 66
   },
@@ -481,7 +481,7 @@
    "share": 0.00258,
    "rank_change": -7,
    "new_entry": false,
-   "eci": 158.4,
+   "eci": 158.3,
    "arena": 1487.8,
    "arena_rank": 26
   },
@@ -585,7 +585,7 @@
    "share": 0.00166,
    "rank_change": -5,
    "new_entry": false,
-   "eci": 166.5,
+   "eci": 166.4,
    "arena": 1523.1,
    "arena_rank": 3
   },
@@ -611,22 +611,9 @@
    "share": null,
    "rank_change": null,
    "new_entry": false,
-   "eci": 177.2,
+   "eci": 177.3,
    "arena": null,
    "arena_rank": null
-  },
-  {
-   "name": "GPT-6.3 Astra",
-   "maker": "OpenAI",
-   "access": "Closed",
-   "pop_rank": null,
-   "tokens": null,
-   "share": null,
-   "rank_change": null,
-   "new_entry": false,
-   "eci": 174.7,
-   "arena": 1551.6,
-   "arena_rank": 1
   },
   {
    "name": "Claude Opus 5.6",
@@ -637,9 +624,22 @@
    "share": null,
    "rank_change": null,
    "new_entry": false,
-   "eci": 174.7,
+   "eci": 175.8,
    "arena": 1493.8,
    "arena_rank": 19
+  },
+  {
+   "name": "GPT-6.3 Astra",
+   "maker": "OpenAI",
+   "access": "Closed",
+   "pop_rank": null,
+   "tokens": null,
+   "share": null,
+   "rank_change": null,
+   "new_entry": false,
+   "eci": 174.8,
+   "arena": 1551.6,
+   "arena_rank": 1
   },
   {
    "name": "GPT-6.2 Astra",
@@ -650,7 +650,7 @@
    "share": null,
    "rank_change": null,
    "new_entry": false,
-   "eci": 171.0,
+   "eci": 171.1,
    "arena": 1458.7,
    "arena_rank": 75
   },
@@ -676,7 +676,7 @@
    "share": null,
    "rank_change": null,
    "new_entry": false,
-   "eci": 168.9,
+   "eci": 169.0,
    "arena": 1492.4,
    "arena_rank": 20
   },
@@ -702,7 +702,7 @@
    "share": null,
    "rank_change": null,
    "new_entry": false,
-   "eci": 166.3,
+   "eci": 166.2,
    "arena": 1501.3,
    "arena_rank": 10
   },
@@ -728,7 +728,7 @@
    "share": null,
    "rank_change": null,
    "new_entry": false,
-   "eci": 164.3,
+   "eci": 164.2,
    "arena": 1489.7,
    "arena_rank": 23
   },
@@ -798,5 +798,5 @@
    "arena_rank": 5
   }
  ],
- "generated_at": "2026-12-28T00:07:11Z"
+ "generated_at": "2026-12-29T00:06:34Z"
 }

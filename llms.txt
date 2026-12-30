@@ -2,7 +2,7 @@
 
 > Free, ad-free daily tracker of the most-used AI models and how smart they are. Popularity (OpenRouter token share) is shown next to two separate intelligence scores: Epoch Capabilities Index (ECI) and LMArena Arena Score. Scores are never blended into one number.
 
-Last updated: December 29, 2026 (UTC)
+Last updated: December 30, 2026 (UTC)
 
 ## Pages and data
 
@@ -31,29 +31,29 @@ Last updated: December 29, 2026 (UTC)
 
 ## Highest Epoch Capabilities Index (among models on the chart)
 
-1. GPT-Ada (OpenAI): ECI 177.3
-2. Claude Opus 5.6 (Anthropic, Closed weights): ECI 175.8
-3. GPT-6.3 Astra (OpenAI, Closed weights): ECI 174.8
-4. Claude Fable 5.2 (Anthropic, Closed weights): ECI 172.1
-5. GPT-6.2 Astra (OpenAI, Closed weights): ECI 171.1
-6. Gemini 4 Neon (Google DeepMind, Closed weights): ECI 170.9
-7. Gemini 4 Carbon (Google DeepMind, Closed weights): ECI 169.6
-8. GPT-6.2 Sol (OpenAI, Closed weights): ECI 169.4
-9. GPT-6 Astra (OpenAI, Closed weights): ECI 169.4
-10. Claude Sonnet 5.6 (Anthropic, Closed weights): ECI 169.0
+1. GPT-Ada (OpenAI): ECI 177.7
+2. Claude Opus 5.6 (Anthropic, Closed weights): ECI 176.5
+3. GPT-6.3 Astra (OpenAI, Closed weights): ECI 174.5
+4. Claude Fable 5.2 (Anthropic, Closed weights): ECI 172.6
+5. GPT-6.2 Astra (OpenAI, Closed weights): ECI 171.5
+6. Gemini 4 Neon (Google DeepMind, Closed weights): ECI 171.2
+7. Gemini 4 Carbon (Google DeepMind, Closed weights): ECI 169.8
+8. Claude Sonnet 5.6 (Anthropic, Closed weights): ECI 169.7
+9. GPT-6 Astra (OpenAI, Closed weights): ECI 169.7
+10. GPT-6.2 Sol (OpenAI, Closed weights): ECI 169.6
 
 ## Highest LMArena Arena Score (among models on the chart)
 
-1. GPT-6.3 Astra (OpenAI, Closed weights): 1552
-2. Gemini 4 Carbon (Google DeepMind, Closed weights): 1529
+1. GPT-6.3 Astra (OpenAI, Closed weights): 1551
+2. Gemini 4 Carbon (Google DeepMind, Closed weights): 1531
 3. Gemini 4 Argon (Google DeepMind, Closed weights): 1523
 4. Gemini 4 Neon (Google DeepMind, Closed weights): 1518
-5. Muse Wonder (Meta AI, Closed weights): 1515
-6. Claude Fable 5.2 (Anthropic, Closed weights): 1505
+5. Muse Wonder (Meta AI, Closed weights): 1514
+6. Claude Fable 5.2 (Anthropic, Closed weights): 1504
 7. Claude Fable 5 (Anthropic, Closed weights): 1504
 8. Claude Opus 5.5 (Anthropic, Closed weights): 1503
-9. Claude Fable 5.1 (Anthropic, Closed weights): 1501
-10. Gemini 3.8 Flash (Google DeepMind, Closed weights): 1498
+9. Claude Fable 5.1 (Anthropic, Closed weights): 1500
+10. Gemini 4 Hydrogen (Google DeepMind, Closed weights): 1498
 
 ## Sources (each CC BY 4.0)
 
